@@ -1,0 +1,110 @@
+ROTINA DE REPOSIÇÃO DO STUDIO EDITORIAL
+
+Leia este arquivo e o README antes de configurar o executor. O Studio decide
+quais vagas podem ser preenchidas, valida os criativos e agenda pelo Buffer.
+O executor dispara as consultas, gera e confere as artes e envia os arquivos.
+Use Power Automate ou outro executor capaz de fazer as chamadas HTTPS.
+
+1. PREPARAR A INSTALAÇÃO DA EMPRESA
+
+- Use o endereço HTTPS, o Worker, o D1, o R2 e as credenciais da própria empresa.
+  Ao implantar uma cópia, substitua os valores de exemplo no wrangler.jsonc.
+- Configure STUDIO_INSTAGRAM_PROFILE e INTEGRATION_ENCRYPTION_KEY. Em
+  Integrações, conecte a chave do Buffer da empresa e confirme o canal.
+- Guarde um STUDIO_AUTOMATION_TOKEN próprio no Worker e no cofre do executor.
+  Preserve os tokens, as chaves e os cabeçalhos de autorização fora do Git e
+  do histórico de execução. A chave do Buffer fica no Studio.
+- Mantenha STUDIO_BUFFER_PUBLISH_ENABLED e STUDIO_AUTOMATION_ENABLED em false
+  durante a configuração. Com o token de automação, é possível testar
+  tools/list, consultar get_editorial_workspace e validar o canal com
+  verify_buffer_connection nessa etapa. Ative os dois controles somente após validar o canal e o fluxo e obter a autorização
+  para agendar no Instagram da empresa.
+- Se usar Power Automate, crie um fluxo de nuvem agendado, execute uma
+  instância por vez e processe as vagas em série. O fluxo precisa de ações
+  HTTP de saída e de uma etapa que gere e devolva os bytes do JPEG. Nas ações
+  que enviam ou recebem tokens, habilite entradas e saídas seguras.
+  Documentação sobre recorrência e proteção de dados no fluxo
+  https://learn.microsoft.com/power-automate/run-scheduled-tasks
+  https://learn.microsoft.com/power-automate/guidance/coding-guidelines/use-secure-inputs-outputs-triggers
+
+2. CONSULTAR A FILA E RESPEITAR A DIREÇÃO EDITORIAL
+
+- O padrão inicial é feed 4:5, com respiro às 12h e gancho às 18h todos os dias
+  no horário de São Paulo. Para esse padrão, consulte às 12h15 e às 18h15.
+  Os horários dos posts vêm da resposta do Studio. Use a cadência configurada
+  pela nova empresa ao ajustar os horários de consulta.
+- A meta inicial é de oito posts na fila. O Studio consulta a fila real do
+  canal. Uma nova dupla exige duas vagas livres. Uma dupla em andamento
+  tem prioridade e pode ter apenas uma peça por concluir.
+- A empresa define suas próprias pautas e referências em lib/editorial.json,
+  lib/editorial-daily.json e lib/feed-topics.ts. Durante a execução, siga a
+  diretriz e os horários retornados no plano vigente. Consulte também os
+  posts recentes retornados pelo plano para evitar repetições.
+- Respiro usa finalidade repertorio ou institucional. Gancho usa comercial.
+  Varie as famílias de assunto no mesmo dia e nos ganchos próximos. Use o
+  ID do tema em recommendedTopics e respeite avoidTopics. Escolha um fundo
+  de editorial.sceneFamilies que esteja fora de avoidSceneFamilies. Use a
+  assinatura indicada em signature. Quando ela for monograma, confira o
+  arquivo autorizado indicado em editorial.monogramUrl.
+- Confira leitura no celular, ortografia, correspondência entre imagem e
+  texto, dados e origem da mídia. O gancho comercial deve deixar a oferta
+  compreensível. Use apenas referências com origem e uso autorizados.
+- A dupla automática é para artes sem pessoas da equipe. Para criativos
+  com equipe, use o fluxo de revisão do painel com retrato autorizado,
+  nome, cargo e aprovação humana da versão antes de enviar ao Buffer.
+
+3. CHAMAR O STUDIO
+
+Envie POST para <STUDIO_ORIGIN>/mcp com Content-Type: application/json e
+Authorization: Bearer <STUDIO_AUTOMATION_TOKEN>. Cada chamada tools/call
+tem o seguinte formato. Use um id por requisição.
+
+{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"plan_synky_daily_refill","arguments":{}}}
+
+Confira o status HTTP, error do JSON-RPC e result.isError. Uma resposta HTTP
+200 ainda pode conter erro da ferramenta. Em caso de sucesso, converta o
+texto JSON em result.content[0].text em um objeto ou lista.
+
+A. Planejar com plan_synky_daily_refill
+   Sem batchId, encerre a execução. Havendo batchId, processe apenas os
+   slots devolvidos. Reuse a arte quando hasArt for true. Preserve os IDs
+   e horários. Antes de preparar a próxima vaga da dupla, consulte o plano
+   novamente para levar em conta o tema e o fundo da peça anterior.
+
+B. Preparar cada vaga sem arte com prepare_synky_daily_art
+   Em params.arguments, envie batch_id (do batchId do plano), slot_id (do
+   id da vaga), title, headline, caption, topic, purpose, signature,
+   scene_family, scene_description e image_prompt. Preencha todos os campos.
+   Tenha o JPEG conferido antes de chamar a preparação. A resposta devolve
+   uploadUrl e um token temporário com validade de 30 minutos.
+
+C. Enviar o JPEG conferido
+   Antes de enviar o token, confirme que uploadUrl usa a mesma origem HTTPS
+   configurada para o Studio. Faça POST com o JPEG binário de até 5 MB,
+   Content-Type: image/jpeg. O cliente HTTP deve enviar Content-Length
+   com o tamanho em bytes. Use
+   Authorization: Bearer <token temporário da vaga>. Envie X-Editorial-Check
+   em ASCII com a evidência da conferência, com até 900 caracteres.
+   Uma resposta bem-sucedida confirma o id da vaga e o status ready.
+
+D. Agendar com publish_synky_daily_refill
+   Depois de conferir o recebimento de todas as artes pendentes, chame com
+   {"batch_id":"<batchId do plano>"} em params.arguments. Registre o id, o
+   status, o horário e o bufferId devolvidos. Com bufferId, scheduled confirma
+   agendamento e published confirma publicação.
+
+4. RETOMAR UMA EXECUÇÃO
+
+- Após uma interrupção, consulte plan_synky_daily_refill novamente. Use as
+  vagas atuais e o lote em curso. Preserve artes recebidas e IDs confirmados.
+  Se a autorização de upload expirar, obtenha outra para a mesma vaga ainda
+  sem arte, usando o plano vigente.
+- Evite reenvios HTTP automáticos nas ações que mudam estado. Se faltar
+  confirmação, confira no painel e no Buffer antes de repetir. Se a peça
+  estiver em sending e sem bufferId, interrompa o envio e peça a conferência
+  do administrador. Preserve peças confirmadas e deixe vagas vencidas
+  serem substituídas pelo plano, conforme a disponibilidade.
+- Registre o horário da execução, o lote, as vagas, os IDs confirmados e a
+  mensagem de falha que ajude a investigar. Preserve os tokens em segredo.
+- Para pausar a rotina, pause o executor e desative STUDIO_AUTOMATION_ENABLED.
+  Os posts já agendados continuam na fila do Buffer.

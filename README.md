@@ -46,6 +46,8 @@ Configure e-mails autorizados em `STUDIO_EDITOR_EMAILS` (separados por vírgula)
 
 ## Conectar Buffer e reutilizar a automação
 
+O [guia da rotina editorial](ROTINA-EDITORIAL.txt) descreve a configuração do executor, as chamadas HTTPS, a validação das artes e a retomada de envios.
+
 1. Configure `STUDIO_INSTAGRAM_PROFILE` com o perfil profissional da nova empresa. Adicione `INTEGRATION_ENCRYPTION_KEY` como secret e conecte a chave própria do Buffer em **Integrações**. O painel confere a conta pelo nome do perfil e retorna o estado e o tamanho da fila.
 2. Mantenha os dois controles desligados enquanto configura a operação. Ative `STUDIO_BUFFER_PUBLISH_ENABLED=true` quando o canal estiver validado e a equipe puder agendar pelo painel.
 3. Para reposição automática, crie um `STUDIO_AUTOMATION_TOKEN` próprio e configure um executor externo para chamar `<STUDIO_ORIGIN>/mcp` com `Authorization: Bearer <token>`. O executor precisa ter acesso a um gerador de imagens e enviar os JPEGs conferidos. Ative `STUDIO_AUTOMATION_ENABLED=true` quando o fluxo estiver pronto.
