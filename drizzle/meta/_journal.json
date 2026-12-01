@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1793384717650,
+      "tag": "0000_redundant_maestro",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1793388737845,
+      "tag": "0001_outgoing_kulan_gath",
+      "breakpoints": true
+    }
+  ]
+}

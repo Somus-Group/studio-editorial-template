@@ -1,0 +1,192 @@
+{
+  "version": "4.8",
+  "distribution": {
+    "pautas_feed": 16,
+    "stories_correspondentes": 16,
+    "pautas_por_semana": 4,
+    "finalidade": {
+      "comercial": 8,
+      "institucional": 4,
+      "repertorio": 4
+    },
+    "funcoes_comerciais": {
+      "identificacao": 2,
+      "criterio_pratico": 2,
+      "prova_e_processo": 2,
+      "oferta_clara": 2
+    },
+    "densidade": {
+      "baixa": 8,
+      "media": 6,
+      "alta": 2
+    },
+    "proporcoes": "Referência inicial: 50% diretamente ligado às entregas, 25% institucional e 25% repertório/respiro. Não é promessa de desempenho.",
+    "cobertura_servicos": "Distribuir as pautas comerciais entre os serviços comprovados da empresa conforme relevância e evidência. Evitar repetir o mesmo assunto ou forçar um gancho comercial em toda pauta.",
+    "flexibilidade": "Uma ocorrência real pode mudar a sequência; repor o equilíbrio na janela móvel seguinte, com justificativa registrada. Não reservar um dia fixo para cada serviço ou pessoa.",
+    "semana_base": "Duas pautas comerciais (uma identificação/critério e uma prova/oferta), uma institucional e um respiro de repertório. Institucional simples mais respiro asseguram ao menos duas peças de baixa densidade por semana."
+  },
+  "signature": {
+    "padrao": "Sem assinatura por padrão. Usar o monograma oficial da marca na vaga prevista, quando disponível.",
+    "referencia_ciclo": "Reservar uma ocorrência a cada dez vagas do feed para o monograma oficial, pequeno e legível. Usar somente se a marca tiver fornecido um arquivo autorizado.",
+    "prioridades": [
+      "comunicado institucional que precise de autoria explícita",
+      "prova ou apresentação formal em que identificar a marca seja útil"
+    ],
+    "aplicacao": "Uma assinatura discreta e legível, sem rodapé obrigatório. Em carrossel, preferir uma ocorrência contextual, sem repetir em todas as telas e sem assinar a capa automaticamente.",
+    "story": "Decidir separadamente. Uma capa assinada não torna obrigatória a assinatura no story correspondente.",
+    "proibicao_de_substituto": "Não trocar o logo retirado por arroba, marca d’água, selo ou nome obrigatório em todas as peças.",
+    "consistencia_sem_logo": [
+      "Manrope e hierarquia consistente",
+      "Base tonal neutra consistente, verde acinzentado pontual e fotografia natural de baixa saturação.",
+      "tom de voz",
+      "tratamento fotográfico",
+      "qualidade do enquadramento e do espaço"
+    ],
+    "equipe": "Nome e cargo continuam obrigatórios quando há integrante; são identificação profissional, não assinatura da marca."
+  },
+  "license": {
+    "terminologia": "Preferir 'imagem com uso comercial permitido e licença registrada'. Gratuita não significa sem direitos autorais.",
+    "registro_minimo": [
+      "URL da página da imagem",
+      "autor",
+      "origem",
+      "licença e URL",
+      "data da conferência",
+      "restrições",
+      "atribuição quando aplicável",
+      "evidência de autorização quando necessária"
+    ],
+    "proibir": [
+      "reutilizar fotografia de terceiros sem licença autorizada",
+      "tratar Pinterest/Google/Instagram como fonte de licença",
+      "usar imagem como case da empresa sem vínculo documentado",
+      "atribuir garantia geral de ausência de direitos a imagem gerada por IA"
+    ],
+    "fontes_primarias_verificadas": [
+      {
+        "fonte": "Unsplash",
+        "licenca": "https://unsplash.com/license",
+        "uso": "Uso comercial, edição e distribuição; crédito não obrigatório segundo licença consultada.",
+        "limite_arquitetura": "https://help.unsplash.com/en/articles/2612326-can-i-use-images-of-landmarks-and-notable-buildings",
+        "observacao": "Edifícios reconhecíveis podem envolver direitos próprios; a licença da fotografia não resolve automaticamente esse ponto.",
+        "verificado_em": "2026-11-03"
+      },
+      {
+        "fonte": "Pexels",
+        "licenca": "https://www.pexels.com/license/",
+        "faq_comercial": "https://help.pexels.com/hc/en-us/articles/360042295214-Can-I-use-the-photos-and-videos-for-a-commercial-project",
+        "uso": "Uso comercial e edição; crédito não obrigatório.",
+        "limite": "Não sugerir endosso. Marcas e obras retratadas podem exigir permissão adicional.",
+        "verificado_em": "2026-11-03"
+      },
+      {
+        "fonte": "CC0 1.0",
+        "licenca": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "uso": "Cópia, modificação e uso comercial.",
+        "limite": "Não elimina direitos de marcas, imagem e privacidade; não garante que quem aplicou CC0 detinha todos os direitos.",
+        "verificado_em": "2026-11-03"
+      }
+    ],
+    "selecao_pratica": "Priorizar texturas e detalhes arquitetônicos não identificáveis quando adequados à pauta. Dúvida concreta sobre direitos de terceiro bloqueia o ativo; escolher alternativa. Crédito exigido pela licença é separado da assinatura da marca."
+  },
+  "review": {
+    "quando": "No planejamento, antes de gerar e depois de cada lote futuro autorizado.",
+    "janelas": [
+      9,
+      12
+    ],
+    "usar": "Ordem real de publicação e capas de carrosséis, incluindo vizinhança com o acervo que já estiver no perfil. Não avaliar somente as peças novas lado a lado em ordem conveniente.",
+    "criterios": [
+      "Ao menos duas peças de baixa densidade por semana: institucional simples e respiro de repertório; revisar também janelas móveis de nove e 12 para evitar concentração.",
+      "Não encadear peças de alta densidade. No máximo uma alta por semana; o exemplo inicial usa duas no ciclo de 16. Inserir uma peça de baixa densidade na vizinhança.",
+      "Não repetir mesma posição de headline, escala, recorte e massa de cor por três capas consecutivas.",
+      "Alternar fotografia, cor e textura com intenção, sem impor xadrez ou mosaico dependente de ordem perfeita.",
+      "Manter cada peça válida isoladamente, inclusive quando visualizada fora do perfil ou nos stories.",
+      "Registrar por que a assinatura está presente, e verificar se sua frequência voltou a dominar o conjunto.",
+      "Conferir unidade tonal: sete capas neutras/fotográficas como referência e até duas de campo de cor/contraste na janela de nove, sem cota obrigatória.",
+      "A imagem deve conduzir. Manter os títulos compactos e verificar a legibilidade na peça aberta."
+    ],
+    "evidencia": "Registrar classificação de densidade, finalidade, assinatura e diagnóstico da janela. Revisão simulada não equivale a pesquisa de audiência nem prova de ganho de engajamento."
+  },
+  "visual": {
+    "cor": {
+      "principio": "Uma família tonal predominante no conjunto; variação vem da luz, material, enquadramento e assunto, sem trocar a cor dominante a cada publicação.",
+      "base": [
+        "porcelana/off-white",
+        "pedra/areia de baixa saturação",
+        "grafite neutro para contraste"
+      ],
+      "verde": "Verde sálvia acinzentado e dessaturado, usado pontualmente dentro de uma família de tons.",
+      "grade_9": "Referência inicial: sete capas predominantemente neutras ou fotografias com tratamento neutro e até duas capas de campo de cor/contraste, sendo verde pontual e grafite opcional. Não preencher cotas de cor nem impor xadrez.",
+      "fotografia": "Preservar variações reais de luz, madeira e pedra, com tratamento natural de baixa saturação. Evitar laranja excessivo, filtros verdes, aparência monocromática artificial e aumento de saturação para destacar a peça.",
+      "reprovar": "A primeira impressão da grade é uma coleção de fundos de cores diferentes; o verde aparece em vários tons disputando atenção."
+    },
+    "tipografia": {
+      "principio": "A imagem conduz a primeira leitura; o texto acompanha com hierarquia discreta e contraste suficiente. Tamanho de fonte e quantidade de palavras são decisões separadas.",
+      "comparacao": "Definir a escala a partir da leitura no celular e da área útil de texto de cada imagem.",
+      "referencia_1080": "Para futuras peças com 1080 px de largura: headline aproximadamente 48–64 px; apoio 32–40 px; frase de respiro 36–48 px. Faixas de partida, ajustadas à fonte e ao contraste; nunca encolher para encaixar um parágrafo.",
+      "ocupacao": "Buscar bloco de texto compacto em cerca de 15–25% da área da arte; respiros abaixo disso quando possível. Não confundir área do bloco com área de tinta das letras. Não espalhar a mesma frase do topo ao rodapé.",
+      "linhas": "Headline preferencialmente em duas ou três linhas curtas, sem uma palavra por linha ou empilhamento monumental. Frases de respiro em uma ou duas linhas quando possível.",
+      "mensagem": "Encurtar ou reescrever quando necessário, preservando gancho e entrega comercial explícita. Não remover a explicação do serviço só para diminuir a fonte; não transferir a compreensão para a legenda.",
+      "hierarquia": "Headline moderada, apoio menor mas legível. Evitar negrito pesado, caixa alta contínua e contraste tipográfico exagerado em todas as capas.",
+      "teste": "Na grade 3×3, avaliar predominância visual das imagens e equilíbrio. Na peça aberta a cerca de 360 px de largura, conferir leitura confortável do texto essencial. Não exigir que todo apoio seja lido na miniatura da grade.",
+      "reprovar": "Texto vira a principal massa visual em quase todas as capas; fonte foi reduzida até ficar ilegível; headline ocupa grande parte da imagem ou serviço ficou incompreensível."
+    },
+    "imagem_e_luz": {
+      "priorizar": [
+        "Arquitetura original/conceitual ou fotografia licenciada com planos calmos, profundidade e espaço útil para leitura.",
+        "Luz lateral, sombra suave ou luz recortada que revele materiais.",
+        "Texturas táteis discretas de cimento queimado, pedra e papel."
+      ],
+      "evitar": [
+        "Adicionar adereços, ícones, molduras ou grafismos para substituir a cor retirada.",
+        "Repetir o mesmo livro ou o mesmo ambiente em todas as peças.",
+        "Apresentar cena de IA como fotografia de obra ou portfólio real."
+      ],
+      "regra": "Preservar beleza e presença da imagem; variar enquadramento e iluminação dentro da mesma família tonal."
+    }
+  },
+  "team": {
+    "fonte": "Conferir a função atual na página oficial da equipe antes de cada lote com pessoas; registrar fonte e cargo.",
+    "vinculo": "Escolher o assunto a partir da função. Nome e cargo do site devem aparecer legíveis na arte. Não atribuir tarefas específicas, contas, cases, resultados ou falas não documentados.",
+    "brief_obrigatorio": [
+      "pessoa",
+      "cargo_confirmado",
+      "fonte_cargo",
+      "retrato_original",
+      "tema",
+      "justificativa_funcao_tema",
+      "frase_principal_unica",
+      "texto_da_identificacao",
+      "justificativa_de_concisao"
+    ],
+    "imagem": "Usar retrato oficial como retrato; preservar identidade. Não inventar bastidores, reuniões, depoimentos ou atividade profissional a partir de uma foto posada.",
+    "revisao": "Comparar nome, cargo, pessoa e assunto antes de gerar e na imagem pronta. Ausência de fonte, cargo incorreto ou tema incompatível reprova. Conferir uma frase principal + nome + cargo, sem apoio descritivo. Leitura clara com retrato protagonista e tipografia confortável.",
+    "alcance": "Regra para futuros criativos com equipe, além dos critérios gerais de primeiro contato; não autoriza novas gerações por si.",
+    "texto_enxuto": {
+      "principio": "Retrato é o foco; texto editorial reduzido a uma única frase curta, além do nome completo e cargo oficial.",
+      "elementos_textuais": [
+        "Uma frase principal",
+        "Nome completo",
+        "Cargo oficial"
+      ],
+      "agrupamento": "Dois grupos discretos: frase principal e identificação (nome + cargo). Não criar um terceiro grupo de descrição ou bio.",
+      "frase": "Preferir 5–9 palavras; admitir até 12 somente se indispensável à clareza. Uma ideia, preferencialmente em duas linhas curtas. Não é contagem para truncar sentido ou forçar fonte pequena.",
+      "retirar_por_padrao": [
+        "parágrafo ou linha de apoio",
+        "segunda headline",
+        "bio ou resumo da função",
+        "etiqueta adicional de serviço",
+        "CTA na arte",
+        "citação ou depoimento inventado"
+      ],
+      "clareza": "Em finalidade comercial, a própria frase principal deve indicar marketing/entrega/ação reconhecível. Se faltar contexto, reescrever essa frase; não voltar a adicionar apoio nem delegar a explicação inteira à legenda.",
+      "legenda": "Aprofunda contexto, processo e exemplos depois que a ideia já está clara na arte. Não resgata uma frase vaga.",
+      "identificacao": "Nome e cargo exatos e legíveis; não abreviar ou trocar o cargo para economizar espaço. Não reduzir a fonte até ficar ilegível.",
+      "assinatura": "Nome/cargo não tornam logo obrigatório. Assinatura continua pontual segundo regra geral; não acumular selo, arroba ou rodapé.",
+      "tipografia": "Enxugar conteúdo antes de diminuir a fonte.",
+      "reprovar": "Peça com headline + apoio + identificação; frase genérica que depende da legenda; texto atravessando rosto ou retrato comprimido para caber descrição.",
+      "precedencia": "Quando houver equipe, esta regra substitui a permissão geral de acrescentar apoio: a compreensão deve caber na frase principal, além de nome e cargo."
+    }
+  }
+}

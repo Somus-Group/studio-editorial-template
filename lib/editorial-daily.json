@@ -1,0 +1,30 @@
+{
+  "version": "4.8",
+  "timezone": "America/Sao_Paulo",
+  "platform": "Instagram configurado neste Studio, via Buffer",
+  "platformDisclosure": "Registrar a origem da mídia nos dados internos e respeitar as regras de divulgação da plataforma e do tipo de conteúdo.",
+  "format": "feed estático 4:5",
+  "cadence": "Todos os dias, inclusive sábado e domingo",
+  "slots": {
+    "12:00": {
+      "role": "respiro",
+      "direction": "Arquitetura, luz, material ou textura. Uma frase breve e discreta, um foco, espaço livre e leitura no celular. Posicionamento ou repertório pode se ligar a um tema de serviço pela legenda. Sem assinatura, CTA ou subtítulo na arte."
+    },
+    "18:00": {
+      "role": "gancho",
+      "direction": "Usar fotografia arquitetônica editorial para apresentar uma situação concreta e a entrega da empresa. Preferir uma pergunta curta ou uma manchete compacta, de peso médio, e até uma frase breve de apoio. Integrar o texto em área de respiro dentro da cena, com escala moderada, margens generosas e contraste no celular. Evitar manchete gigante no alto, frases em formato de promoção e hierarquia de varejo."
+    }
+  },
+  "diversity": "Temas diferentes no mesmo dia, mesmo que as peças tenham funções visuais distintas. Nos ganchos, alternar grupos de assunto e conferir a sequência real de 9 e 12 capas.",
+  "topicRotation": "Antes de escrever, defina o assunto principal pela mensagem que o leitor vai levar. Conteúdo para Instagram e planejamento de conteúdo são do mesmo grupo. A geração prioriza os grupos há mais tempo sem publicação e evita repetir no mesmo dia ou entre ganchos a até dois dias de distância. Escolha um ângulo concreto, coerente com a entrega ou a fonte factual.",
+  "signature": "Reservar uma ocorrência a cada dez vagas do feed para o monograma oficial, pequeno e legível. Usar somente se a marca tiver fornecido um arquivo autorizado.",
+  "backgrounds": "Alternar cenário, escala, ângulo, material, luz e composição. Variar entre exterior amplo, vista aérea, natureza, macro de material, composição gráfica, vista superior e interior amplo. Evitar repetir a família de fundo das duas peças vizinhas. Rever a grade em sequência, com base neutra e variação de luminosidade ou temperatura.",
+  "references": "Usar ganchos e respiros aprovados pela própria marca como referência de luz, espaço tipográfico e densidade. Variar cenário, materiais e composição a cada pauta.",
+  "approval": "Duplas automáticas inéditas sem integrantes da equipe. Para criativos com equipe, referências autorizadas, nome e cargo na arte e aprovação humana da versão antes do envio.",
+  "queue": {
+    "target": 8,
+    "refill": 2,
+    "rule": "Consultar a fila do Buffer. Duas vagas iniciam uma dupla. Reaproveitar a arte já recebida e confirmar o mesmo horário antes de repetir um envio. Na transição, completar os horários vagos em dias com post já confirmado."
+  },
+  "checks": "Antes de enviar: validar leitura no celular, relação entre imagem e assunto, evidência factual, origem da mídia e variedade. A legenda deve tratar do assunto da publicação. Registrar a origem da mídia nos dados internos. Em caso de falha, recuperar a mesma dupla e registrar a situação do Buffer."
+}

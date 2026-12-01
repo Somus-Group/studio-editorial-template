@@ -1,0 +1,29 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "studio-editorial-template",
+  "main": "worker/index.ts",
+  "account_id": "43e163bd63a85e6980982098c3a05ccb",
+  "compatibility_date": "2026-05-15",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+  "preview_urls": false,
+  "vars": {
+    "STUDIO_ORIGIN": "https://studio-editorial-template.contato-43e.workers.dev",
+    "STUDIO_AUTOMATION_ENABLED": "false",
+    "STUDIO_BUFFER_PUBLISH_ENABLED": "false"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "studio-editorial-template-db",
+      "database_id": "2a9977dd-a9a4-4108-92cc-d9b4b967d465",
+      "migrations_dir": "drizzle"
+    }
+  ],
+  "r2_buckets": [
+    {
+      "binding": "BUCKET",
+      "bucket_name": "studio-editorial-template-media"
+    }
+  ]
+}
